@@ -7,9 +7,9 @@ This project implements a fact verification system that evaluates the truthfulne
 The system uses a two-stage approach:
 
 1. **Evidence Retrieval**: 
-   - Retrieves the top-5 most relevant evidence sentences for each claim using semantic similarity
-   - Uses cosine similarity between SBERT (Sentence-BERT) embeddings
-   - Current recall performance: approximately 0.19
+   - Retrieves the top-100 most relevant evidence sentences for each claim using bm25
+   - Rerank the evidences using a SentenceTransformer model, with computed cosine similarities
+   - Current recall performance: approximately 0.58
 
 2. **Claim Classification**:
    - Implements a BiLSTM Neural Semantic Matching Network (NSMN) model
