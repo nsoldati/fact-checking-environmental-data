@@ -39,4 +39,10 @@ The complete pipeline is implemented in the notebook. The last two cells will:
 1. Generate development set results
 2. Generate test set results (saved to `predictions.json` and `predictions_test.json`)
 
+## Contributions
+- Anna Gan
+- Nathan Soldati
+
+(The University of Melbourne)
+
 
